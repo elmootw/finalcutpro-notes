@@ -4,3 +4,6 @@
 !*/
 !*.md
 !.gitignore
+
+# 作業規則只給本機的 Claude 看，不進公開 repo
+CLAUDE.md
